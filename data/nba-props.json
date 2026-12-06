@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T05:18:27.896Z",
+  "generated": "2026-12-06T15:01:22.675Z",
   "count": 4,
   "edges": [
     {
@@ -46,15 +46,15 @@
       "player": "Ja Morant",
       "oppName": "POR",
       "line": 19.5,
-      "proj": 20.9,
+      "proj": 20.8,
       "sd": 11.7,
       "projMin": 29.3,
       "minStability": 6.5,
       "pOver": 54.6,
       "overOdds": 1.95,
       "underOdds": 1.82,
-      "edgeOver": 6.5,
-      "edgeUnder": -17.4,
+      "edgeOver": 6.4,
+      "edgeUnder": -17.3,
       "openLine": 18.5,
       "lineMove": 1,
       "lineMoveDir": "against",
