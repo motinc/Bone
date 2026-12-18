@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T03:36:17.572Z",
+  "generated": "2026-12-18T11:52:33.026Z",
   "count": 18,
   "edges": [
     {
@@ -127,7 +127,7 @@
       "oppName": "DEN",
       "line": 11.5,
       "proj": 12.6,
-      "sd": 6.5,
+      "sd": 6.6,
       "projMin": 32.3,
       "minStability": 4.7,
       "pOver": 56.4,
@@ -174,7 +174,7 @@
       "overOdds": 1.82,
       "underOdds": 1.95,
       "edgeOver": -15.9,
-      "edgeUnder": 4.9,
+      "edgeUnder": 4.8,
       "openLine": 15.5,
       "lineMove": -1,
       "lineMoveDir": "against",
@@ -234,7 +234,7 @@
       "overOdds": 1.94,
       "underOdds": 1.83,
       "edgeOver": 1.4,
-      "edgeUnder": -12.6,
+      "edgeUnder": -12.7,
       "openLine": 21.5,
       "lineMove": 1,
       "lineMoveDir": "against",
