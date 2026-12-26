@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T04:10:29.065Z",
+  "generated": "2026-12-26T12:16:55.886Z",
   "count": 23,
   "edges": [
     {
@@ -273,7 +273,7 @@
       "pOver": 52.7,
       "overOdds": 1.86,
       "underOdds": 1.9,
-      "edgeOver": -1.9,
+      "edgeOver": -2,
       "edgeUnder": -10.2,
       "openLine": 23.5,
       "lineMove": 1,
