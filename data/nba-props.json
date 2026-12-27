@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27T03:52:59.614Z",
-  "count": 31,
+  "generated": "2026-12-27T12:31:45.951Z",
+  "count": 32,
   "edges": [
     {
       "player": "Will Riley",
@@ -273,8 +273,8 @@
       "pOver": 58.4,
       "overOdds": 1.79,
       "underOdds": 1.98,
-      "edgeOver": 4.5,
-      "edgeUnder": -17.6,
+      "edgeOver": 4.6,
+      "edgeUnder": -17.7,
       "openLine": 19.5,
       "lineMove": -1,
       "lineMoveDir": "with",
@@ -420,6 +420,26 @@
       "lineMoveDir": "flat",
       "gameCount": 72,
       "injury": null,
+      "flag": "edge>cap — verify (stale line / rest?)"
+    },
+    {
+      "player": "Kevin Porter Jr.",
+      "oppName": null,
+      "line": 10.5,
+      "proj": 16.1,
+      "sd": 9,
+      "projMin": 31.7,
+      "minStability": 4.8,
+      "pOver": 73.4,
+      "overOdds": 1.96,
+      "underOdds": 1.81,
+      "edgeOver": 43.8,
+      "edgeUnder": -51.8,
+      "openLine": 10.5,
+      "lineMove": 0,
+      "lineMoveDir": "flat",
+      "gameCount": 38,
+      "injury": "day-to-day",
       "flag": "edge>cap — verify (stale line / rest?)"
     },
     {
